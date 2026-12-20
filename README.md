@@ -1,7 +1,6 @@
 <div align="center">
-
+  
 # Hi there, I'm Mallarapu Yaswanth 👋
-
 ### Software Engineer | AI & Machine Learning | Backend & Full-Stack Development | Map Visualization
 
 <!-- Animated Typing Header -->
